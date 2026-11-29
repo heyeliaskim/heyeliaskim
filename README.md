@@ -1,8 +1,6 @@
 # Hello, I'm Elias
 <a href="https://www.linkedin.com/in/eliaskim1"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a technical instructor experienced in helping adult learners earn industry certifications and building foundational knowledge to help kickstart their careers in IT.
-
 My journey in technical instruction has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
 
 ## Skills
