@@ -8,8 +8,6 @@ I use this repository to document hands-on projects, explore new technologies, a
 
 My goal is to bridge the gap between technical knowledge and real-world application while sharing what I learn along the way.
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
-
 ## Skills
 
 |                                               |                            |
