@@ -8,6 +8,10 @@ This repository serves as a collection of hands-on projects where I explore new 
 
 My goal is to build on my existing knowledge through hands-on experience while documenting and sharing what I learn along the way.
 
+## Projects
+- [Wazuh SOC Lab](https://github.com/heyeliaskim/Wazuh-SOC-Lab)
+- [Active Directory](https://github.com/heyeliaskim/Active-Directory-Lab)
+
 <!-- |                                               |                            |
 |-----------------------------------------------|----------------------------|
 | SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
@@ -61,6 +65,3 @@ My goal is to build on my existing knowledge through hands-on experience while d
 
 
 </div>
-
-## Projects
-- Wazuh SOC Lab
