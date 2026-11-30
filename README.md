@@ -4,9 +4,9 @@
 I am an IT professional with a background in technical instruction and instructional management. Throughout my career, I have helped adult learners develop technical skills and earn industry certifications to launch successful careers in IT.
 
 ## Objective
-I use this repository to document hands-on projects, explore new technologies, and strengthen my practical skills in IT and cybersecurity.
+This repository serves as a collection of hands-on projects where I explore new technologies, apply technical concepts, and develop practical IT and cybersecurity skills.
 
-My goal is to bridge the gap between technical knowledge and real-world application while sharing what I learn along the way.
+My goal is to build on my existing knowledge through hands-on experience while documenting and sharing what I learn along the way.
 
 ## Skills
 
