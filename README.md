@@ -1,7 +1,7 @@
 # Hello, I'm Elias
 <a href="https://https://www.linkedin.com/in/eliaskim1/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am an IT professional with a background in technical instruction and instructional management. Throughout my career, I have helped hundreds of adult learners develop technical skills and earn industry certifications needed to launch successful careers in IT.
+I am an IT professional with a background in technical instruction and instructional management. Throughout my career, I have helped adult learners develop technical skills and earn industry certifications to launch successful careers in IT.
 
 ## Objective
 I use this repository to document hands-on projects, explore new technologies, and strengthen my practical skills in IT and cybersecurity.
