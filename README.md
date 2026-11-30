@@ -8,8 +8,6 @@ This repository serves as a collection of hands-on projects where I explore new 
 
 My goal is to build on my existing knowledge through hands-on experience while documenting and sharing what I learn along the way.
 
-## Skills
-
 |                                               |                            |
 |-----------------------------------------------|----------------------------|
 | Technical Instruction                         | CompTIA A+, CompTIA Network+, AWS re/Start |
