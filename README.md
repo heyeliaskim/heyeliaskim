@@ -8,10 +8,9 @@ This repository serves as a collection of hands-on projects where I explore new 
 
 My goal is to build on my existing knowledge through hands-on experience while documenting and sharing what I learn along the way.
 
-|                                               |                            |
+<!-- |                                               |                            |
 |-----------------------------------------------|----------------------------|
-| Technical Instruction                         | CompTIA A+, CompTIA Network+, AWS re/Start |
-<!--| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
 | Security Automation with Shuffle SOAR         | SOC Automation Lab|
 | Incident Response Planning and Execution      | SOC Automation Lab|
