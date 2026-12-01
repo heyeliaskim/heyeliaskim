@@ -1,12 +1,12 @@
 # Hello, I'm Elias
 <a href="https://https://www.linkedin.com/in/eliaskim1/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am an IT professional with a background in technical instruction and instructional management. Throughout my career, I have helped adult learners develop technical skills and earn industry certifications to launch successful careers in IT.
+I am an IT professional with a background in technical instruction and instructional management. Throughout my career, I have helped adult learners learn software, develop technical skills, and earn industry certifications to launch successful careers in IT.
 
 ## Objective
-This repository serves as a collection of hands-on projects where I explore new technologies, apply technical concepts, and develop practical IT and cybersecurity skills.
+This repository is used to document my hands-on projects as I explore different technologies, put technical concepts into practice, and strengthen my IT and cybersecurity skills.
 
-My goal is to build on my existing knowledge through hands-on experience while documenting and sharing what I learn along the way.
+My goal is to build on my existing knowledge, gain practical experience, and share what I learn along the way.
 
 ## Projects
 - [Wazuh SOC Lab](https://github.com/heyeliaskim/Wazuh-SOC-Lab)
