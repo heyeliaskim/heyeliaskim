@@ -10,7 +10,7 @@ My goal is to build on my existing knowledge through hands-on experience while d
 
 ## Projects
 - [Wazuh SOC Lab](https://github.com/heyeliaskim/Wazuh-SOC-Lab)
-- [Active Directory](https://github.com/heyeliaskim/Active-Directory-Lab)
+- [Active Directory Architecture Lab](https://github.com/heyeliaskim/Active-Directory-Lab)
 
 <!-- |                                               |                            |
 |-----------------------------------------------|----------------------------|
