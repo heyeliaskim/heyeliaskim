@@ -11,6 +11,7 @@ My goal is to build on my existing knowledge, gain practical experience, and sha
 ## Projects
 - [Wazuh SOC Lab](https://github.com/heyeliaskim/Wazuh-SOC-Lab)
 - [Active Directory Architecture Lab](https://github.com/heyeliaskim/Active-Directory-Lab)
+- [Active Directory Security Monitoring Lab](https://github.com/heyeliaskim/Active-Directory-Security-Monitoring-Lab)
 
 <!-- |                                               |                            |
 |-----------------------------------------------|----------------------------|
