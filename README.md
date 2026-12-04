@@ -14,7 +14,7 @@ This repository documents my hands-on projects in IT and cybersecurity. Through 
 <table>
 <tr>
 <td>
-<h3><a href="https://github.com/heyeliaskim/Wazuh-SOC-Lab">Wazuh SOC Home Lab</a></h3>
+<h3><a href="(https://github.com/heyeliaskim/wazuh-soc-lab)">Wazuh SOC Home Lab</a></h3>
 <p>SIEM, log analysis, custom detection rules, file integrity monitoring, and automated threat containment.</p>
 <strong>Status:</strong> Completed
 </td>
@@ -24,7 +24,7 @@ This repository documents my hands-on projects in IT and cybersecurity. Through 
 <table>
 <tr>
 <td>
-<h3><a href="https://github.com/heyeliaskim/Active-Directory-Infrastructure">Active Directory Infrastructure Lab</a></h3>
+<h3><a href="(https://github.com/heyeliaskim/active-directory-infrastructure)">Active Directory Infrastructure Lab</a></h3>
 <p>Identity management, PowerShell automation, remote administration, and least privilege.</p>
 <strong>Status:</strong> Completed
 </td>
@@ -34,7 +34,7 @@ This repository documents my hands-on projects in IT and cybersecurity. Through 
 <table>
 <tr>
 <td>
-<h3><a href="https://github.com/heyeliaskim/Active-Directory-Security-Monitoring-Lab">Active Directory Security Monitoring & Incident Response</a></h3>
+<h3><a href="(https://github.com/heyeliaskim/active-directory-security-monitoring)">Active Directory Security Monitoring & Incident Response</a></h3>
 <p>Security auditing, detection engineering, security control validation, and incident investigation.</p>
 <strong>Status:</strong> In Progress
 </td>
