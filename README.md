@@ -41,6 +41,16 @@ This repository documents my hands-on projects in IT and cybersecurity. Through 
 </tr>
 </table>
 
+<table>
+<tr>
+<td>
+<h3><a href="https://github.com/heyeliaskim/physical-and-logical-access-management">Physical and Logical Access Management</a></h3>
+<p>Simulated badge-based access, identity management, security monitoring, control validation, technical documentation, and employee training.</p>
+<strong>Status:</strong> In Progress
+</td>
+</tr>
+</table>
+
 
 ## Technical Skills
 
