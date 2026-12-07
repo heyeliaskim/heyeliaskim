@@ -4,9 +4,9 @@
     <img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-IT professional with a background in technical instruction and instructional management. Throughout my career, I have helped adult learners develop technical skills, earn industry certifications, and prepare for careers in technology.
+My background is in technical instruction and instructional management, with experience teaching computer hardware, networking, operating systems, cloud computing, and cybersecurity.
 
-This repository documents my hands-on projects in IT and cybersecurity. Through these projects, I aim to build on my existing knowledge, explore new technologies, develop practical skills, and share what I learn along the way.
+My portfolio applies that experience to IT infrastructure, identity and access management, security monitoring, incident investigation, and IT service management. Each project focuses on implementation, troubleshooting, configuration validation, and technical documentation.
 
 
 ## Featured Projects
