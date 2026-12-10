@@ -40,6 +40,16 @@ My background in technical instruction and instructional management shapes how I
 </tr>
 </table>
 
+<table>
+<tr>
+<td>
+<h3><a href="https://github.com/heyeliaskim/ServiceNow-ITSM-Lab">ServiceNow ITSM</a></h3>
+<p>Security auditing, detection engineering, security control validation, and incident investigation.</p>
+<strong>Status:</strong> In Progress
+</td>
+</tr>
+</table>
+
 
 
 ## Technical Skills
