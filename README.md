@@ -4,10 +4,9 @@
     <img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-My background is in technical instruction and instructional management, with experience teaching computer hardware, networking, operating systems, cloud computing, and cybersecurity.
+My technical portfolio focuses on building, securing, and supporting the IT infrastructure of Woof Technologies, a simulated organization. These projects address business and security needs through identity and access management, security monitoring, incident response, and IT service management.
 
-My portfolio applies that experience to IT infrastructure, identity and access management, security monitoring, incident investigation, and IT service management. Each project focuses on implementation, troubleshooting, configuration validation, and technical documentation.
-
+My background in technical instruction and instructional management shapes how I approach these projects, with an emphasis on clear documentation, structured troubleshooting, and the role of technology in business operations.
 
 ## Featured Projects
 
