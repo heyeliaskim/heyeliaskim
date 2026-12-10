@@ -6,7 +6,7 @@
 
 My technical portfolio focuses on building, securing, and supporting the IT infrastructure of Woof Technologies, a simulated organization. These projects address business and security needs through identity and access management, security monitoring, incident response, and IT service management.
 
-My background in technical instruction and instructional management shapes how I approach these projects, with an emphasis on clear documentation, structured troubleshooting, and the role of technology in business operations.
+As a technical instruction professional with experience in instructional management, I focus on documenting technical processes, explaining configuration decisions, and demonstrating how IT and security solutions support business operations.
 
 ## Featured Projects
 
