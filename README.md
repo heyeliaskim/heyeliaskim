@@ -33,7 +33,7 @@ As a technical instruction professional with experience in instructional managem
 <table>
 <tr>
 <td>
-<h3><a href="https://github.com/heyeliaskim/active-directory-security-monitoring">Active Directory Security Monitoring & Incident Response</a></h3>
+<h3><a href="https://github.com/heyeliaskim/active-directory-security-monitoring">Active Directory Security Monitoring & Incident Response Lab</a></h3>
 <p>Security auditing, detection engineering, security control validation, and incident investigation.</p>
 <strong>Status:</strong> In Progress
 </td>
@@ -43,7 +43,7 @@ As a technical instruction professional with experience in instructional managem
 <table>
 <tr>
 <td>
-<h3><a href="https://github.com/heyeliaskim/ServiceNow-ITSM-Lab">ServiceNow ITSM</a></h3>
+<h3><a href="https://github.com/heyeliaskim/ServiceNow-ITSM-Lab">ServiceNow ITSM Lab</a></h3>
 <p>Security auditing, detection engineering, security control validation, and incident investigation.</p>
 <strong>Status:</strong> In Progress
 </td>
